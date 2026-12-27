@@ -29,6 +29,8 @@
 ## About
 Collection of scripts related to mpd & mpc.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 | Name              | Description              |
 | --- | --- |
 | **[lastfm-love](./lastfm-love/)** | Love or unlove tracks on lastfm |
